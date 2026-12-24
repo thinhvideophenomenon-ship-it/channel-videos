@@ -1,0 +1,363 @@
+1
+00:00:00,150 --> 00:00:01,220
+How do planes fly?
+
+2
+00:00:01,220 --> 00:00:03,856
+You can feel the answer with your own hand.
+
+3
+00:00:03,856 --> 00:00:06,739
+Imagine a slow car, and your hand flat in the wind.
+
+4
+00:00:06,739 --> 00:00:08,363
+Now tilt it, just a little.
+
+5
+00:00:08,363 --> 00:00:09,969
+Something lifts it.
+
+6
+00:00:09,969 --> 00:00:11,715
+Your hand is pushing air down.
+
+7
+00:00:11,715 --> 00:00:13,769
+And the air is pushing your hand up.
+
+8
+00:00:13,769 --> 00:00:15,505
+That's how planes fly.
+
+9
+00:00:15,505 --> 00:00:17,721
+But it's probably not what you were taught.
+
+10
+00:00:18,121 --> 00:00:20,140
+The classroom story goes like this.
+
+11
+00:00:20,140 --> 00:00:23,183
+A wing is curved on top, and flatter underneath.
+
+12
+00:00:23,183 --> 00:00:25,397
+Two bits of air split up at the front.
+
+13
+00:00:25,397 --> 00:00:27,348
+The one on top has a longer trip.
+
+14
+00:00:27,348 --> 00:00:30,650
+So it has to hurry, to meet its partner at the back.
+
+15
+00:00:30,650 --> 00:00:32,412
+Faster air means lower pressure.
+
+16
+00:00:32,412 --> 00:00:33,929
+So the wing gets sucked up.
+
+17
+00:00:33,929 --> 00:00:34,916
+The end.
+
+18
+00:00:35,016 --> 00:00:36,264
+It's a lovely story.
+
+19
+00:00:36,264 --> 00:00:38,119
+But nobody told the air.
+
+20
+00:00:38,519 --> 00:00:42,369
+Here is the same wing, with lines of smoke drifting past it.
+
+21
+00:00:42,469 --> 00:00:44,352
+Watch one line get cut in two.
+
+22
+00:00:44,352 --> 00:00:46,567
+The top half reaches the back first.
+
+23
+00:00:46,567 --> 00:00:49,237
+And the bottom half never catches up.
+
+24
+00:00:49,837 --> 00:00:51,140
+There is no meeting.
+
+25
+00:00:51,140 --> 00:00:55,179
+In fact, the air on top moves much faster than the story needs.
+
+26
+00:00:55,179 --> 00:00:56,672
+This is a calculation.
+
+27
+00:00:56,672 --> 00:01:02,414
+But when engineers at Cambridge filmed real smoke around a wing, they saw the same thing.
+
+28
+00:01:02,614 --> 00:01:04,377
+And think about a paper plane.
+
+29
+00:01:04,377 --> 00:01:05,570
+Its wings are flat.
+
+30
+00:01:05,570 --> 00:01:08,823
+Both trips are the same length, and it still flies.
+
+31
+00:01:08,823 --> 00:01:13,830
+Some planes even fly upside down, with the curved side facing the ground.
+
+32
+00:01:14,230 --> 00:01:16,480
+So how do planes actually stay in the air?
+
+33
+00:01:16,480 --> 00:01:18,984
+Look at what the wing does to the wind.
+
+34
+00:01:18,984 --> 00:01:21,110
+Far in front, the air comes in level.
+
+35
+00:01:21,110 --> 00:01:23,793
+Just behind the wing, it's heading down.
+
+36
+00:01:23,993 --> 00:01:25,160
+The wing turned it.
+
+37
+00:01:25,160 --> 00:01:28,459
+And you can't push something down, without it pushing you up.
+
+38
+00:01:28,459 --> 00:01:31,549
+That's Newton's third law, and that push is lift.
+
+39
+00:01:31,649 --> 00:01:33,165
+Now for the strange part.
+
+40
+00:01:33,165 --> 00:01:36,335
+Most of that work is done by the top of the wing.
+
+41
+00:01:36,335 --> 00:01:38,571
+Air doesn't just bounce off the bottom.
+
+42
+00:01:38,571 --> 00:01:42,196
+It also follows the top, over the hump and down the slope.
+
+43
+00:01:42,695 --> 00:01:44,531
+So was the pressure story wrong?
+
+44
+00:01:44,531 --> 00:01:44,888
+No.
+
+45
+00:01:44,888 --> 00:01:46,360
+That part is real.
+
+46
+00:01:46,360 --> 00:01:48,381
+This is the pressure around the wing.
+
+47
+00:01:48,381 --> 00:01:49,859
+Blue is lower than normal.
+
+48
+00:01:49,859 --> 00:01:51,294
+Orange is higher.
+
+49
+00:01:51,394 --> 00:01:54,476
+When air bends over the top, the pressure drops there.
+
+50
+00:01:54,476 --> 00:01:57,638
+And air speeds up as it flows into low pressure.
+
+51
+00:01:57,638 --> 00:01:59,435
+So the top air really is faster.
+
+52
+00:01:59,435 --> 00:02:01,430
+Not because it's late for a meeting.
+
+53
+00:02:01,430 --> 00:02:03,327
+Because it's being pushed.
+
+54
+00:02:03,527 --> 00:02:05,543
+Then which one holds the plane up?
+
+55
+00:02:05,543 --> 00:02:07,717
+The pressure, or the air thrown down?
+
+56
+00:02:07,717 --> 00:02:08,194
+Both.
+
+57
+00:02:08,194 --> 00:02:10,557
+It's one force, counted two ways.
+
+58
+00:02:11,057 --> 00:02:12,495
+And that force is huge.
+
+59
+00:02:12,495 --> 00:02:16,519
+A loaded Airbus A three twenty weighs about seventy-eight tonnes.
+
+60
+00:02:16,519 --> 00:02:21,622
+Share that across its wings, and every square metre carries more than six hundred kilos.
+
+61
+00:02:21,622 --> 00:02:24,518
+That's roughly one cow, per square metre.
+
+62
+00:02:24,718 --> 00:02:26,084
+It sounds impossible.
+
+63
+00:02:26,084 --> 00:02:32,003
+But the air around you is already pressing on everything, with about ten tonnes per square metre.
+
+64
+00:02:32,003 --> 00:02:35,318
+You just don't notice, because it pushes from every side.
+
+65
+00:02:35,318 --> 00:02:39,294
+A wing only has to upset that balance by about six percent.
+
+66
+00:02:39,794 --> 00:02:42,293
+This is also why a plane needs a runway.
+
+67
+00:02:42,293 --> 00:02:44,564
+Lift grows with the square of speed.
+
+68
+00:02:44,564 --> 00:02:48,030
+Go twice as fast, and you get four times the lift.
+
+69
+00:02:48,030 --> 00:02:49,870
+So it rolls faster and faster.
+
+70
+00:02:49,870 --> 00:02:53,948
+Then the nose tips up, and the wings can carry the whole weight.
+
+71
+00:02:54,148 --> 00:02:55,777
+The engines don't hold it up.
+
+72
+00:02:55,777 --> 00:02:58,250
+They keep it moving, so the wings can.
+
+73
+00:02:58,250 --> 00:03:01,710
+That's why a plane with no engines doesn't just drop.
+
+74
+00:03:01,710 --> 00:03:06,264
+In two thousand and one, an airliner ran out of fuel over the Atlantic.
+
+75
+00:03:06,264 --> 00:03:10,271
+It glided for about nineteen minutes, and landed on an island.
+
+76
+00:03:10,271 --> 00:03:12,007
+Everyone survived.
+
+77
+00:03:12,507 --> 00:03:14,512
+So why not tilt the wing even more?
+
+78
+00:03:14,512 --> 00:03:15,951
+Up to a point, it works.
+
+79
+00:03:15,951 --> 00:03:17,636
+More tilt, more lift.
+
+80
+00:03:17,736 --> 00:03:21,337
+But tilt too far, and the air can't follow the top any more.
+
+81
+00:03:21,337 --> 00:03:23,931
+It breaks away, and the lift falls.
+
+82
+00:03:24,731 --> 00:03:26,296
+Pilots call this a stall.
+
+83
+00:03:26,296 --> 00:03:28,509
+It has nothing to do with the engine.
+
+84
+00:03:28,509 --> 00:03:32,525
+For many planes, it starts at around sixteen to twenty degrees.
+
+85
+00:03:32,525 --> 00:03:36,710
+The way out is to lower the nose, so the air can grip the wing again.
+
+86
+00:03:37,210 --> 00:03:38,590
+So, how do planes fly?
+
+87
+00:03:38,590 --> 00:03:40,288
+The wing sends the air down.
+
+88
+00:03:40,288 --> 00:03:42,492
+And the air holds the wing up.
+
+89
+00:03:42,792 --> 00:03:44,832
+Which story did they teach you at school?
+
+90
+00:03:44,832 --> 00:03:48,088
+Tell me in the comments, and say which country you're from.
+
+91
+00:03:48,188 --> 00:03:53,202
+And if that one fooled you, find out why your own voice sounds so wrong on a recording.
