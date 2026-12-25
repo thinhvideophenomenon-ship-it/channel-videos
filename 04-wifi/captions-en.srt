@@ -1,0 +1,279 @@
+1
+00:00:00,150 --> 00:00:01,329
+How does Wi-Fi work?
+
+2
+00:00:01,329 --> 00:00:04,036
+Imagine, for a moment, that you could see it.
+
+3
+00:00:04,036 --> 00:00:06,779
+This is a small flat, seen from above, at night.
+
+4
+00:00:06,779 --> 00:00:08,761
+Now, switch on the router.
+
+5
+00:00:09,961 --> 00:00:11,789
+It floods every room with ripples.
+
+6
+00:00:11,789 --> 00:00:15,170
+They're invisible, and they go straight through the walls.
+
+7
+00:00:15,170 --> 00:00:16,877
+And your phone can read them.
+
+8
+00:00:16,877 --> 00:00:18,119
+That's all Wi-Fi is.
+
+9
+00:00:18,119 --> 00:00:20,227
+Messages, written in ripples.
+
+10
+00:00:20,627 --> 00:00:21,578
+Ripples of what?
+
+11
+00:00:21,578 --> 00:00:23,209
+The same thing as light.
+
+12
+00:00:23,209 --> 00:00:27,188
+Light, radio, and Wi-Fi are all waves of electricity and magnetism.
+
+13
+00:00:27,188 --> 00:00:29,429
+They all move at the speed of light.
+
+14
+00:00:29,429 --> 00:00:32,015
+The big difference is their length.
+
+15
+00:00:32,015 --> 00:00:36,531
+More than a hundred waves of green light would fit across a single hair.
+
+16
+00:00:36,531 --> 00:00:39,724
+One wave of Wi-Fi is about as wide as a CD.
+
+17
+00:00:39,824 --> 00:00:42,077
+Your eyes can't catch a wave that big.
+
+18
+00:00:42,077 --> 00:00:44,354
+But a small piece of metal can.
+
+19
+00:00:44,754 --> 00:00:46,916
+That piece of metal is an antenna.
+
+20
+00:00:46,916 --> 00:00:52,955
+Inside the router, electrons get pushed up and down in it, more than two billion times a second.
+
+21
+00:00:52,955 --> 00:00:56,155
+When electrons shake like that, they send out a wave.
+
+22
+00:00:56,255 --> 00:00:59,814
+The wave crosses your room, and hits the antenna in your phone.
+
+23
+00:00:59,814 --> 00:01:03,720
+And the electrons in there start to shake, in the same rhythm.
+
+24
+00:01:03,820 --> 00:01:05,422
+It's a whisper, though.
+
+25
+00:01:05,422 --> 00:01:08,270
+A router sends out around a tenth of a watt.
+
+26
+00:01:08,270 --> 00:01:12,883
+That's about a hundred times less than an ordinary L E D bulb uses.
+
+27
+00:01:13,383 --> 00:01:15,901
+But how do you write a cat video in a wave?
+
+28
+00:01:15,901 --> 00:01:17,616
+First, turn it into numbers.
+
+29
+00:01:17,616 --> 00:01:19,034
+Ones and zeros.
+
+30
+00:01:19,034 --> 00:01:20,350
+Then, change the wave.
+
+31
+00:01:20,350 --> 00:01:21,918
+Make it taller, or shorter.
+
+32
+00:01:21,918 --> 00:01:24,595
+Send it a little early, or a little late.
+
+33
+00:01:24,595 --> 00:01:28,546
+Every combination has a meaning, and both sides know the codebook.
+
+34
+00:01:28,546 --> 00:01:33,625
+On a modern router, that book can hold one thousand and twenty-four different ripples.
+
+35
+00:01:33,625 --> 00:01:36,734
+So each ripple can carry ten ones and zeros.
+
+36
+00:01:36,734 --> 00:01:40,086
+Each one is over in about thirteen millionths of a second.
+
+37
+00:01:40,086 --> 00:01:42,519
+And hundreds of them travel side by side.
+
+38
+00:01:42,519 --> 00:01:45,893
+That's how a whole movie squeezes through thin air.
+
+39
+00:01:46,393 --> 00:01:48,829
+So why does it get so bad in the bathroom?
+
+40
+00:01:48,829 --> 00:01:51,173
+Every wall takes a bite out of the wave.
+
+41
+00:01:51,173 --> 00:01:52,558
+Metal bounces it back.
+
+42
+00:01:52,558 --> 00:01:53,942
+And water soaks it up.
+
+43
+00:01:53,942 --> 00:01:56,473
+Even a fish tank can get in the way.
+
+44
+00:01:56,573 --> 00:01:58,736
+And then there's something stranger.
+
+45
+00:01:58,736 --> 00:02:00,737
+All those bouncing waves overlap.
+
+46
+00:02:00,737 --> 00:02:02,414
+In some spots, they add up.
+
+47
+00:02:02,414 --> 00:02:04,491
+In others, they cancel out.
+
+48
+00:02:04,691 --> 00:02:09,742
+So your home is full of strong spots and weak spots, only a few centimetres apart.
+
+49
+00:02:09,742 --> 00:02:14,194
+Sometimes, moving your phone by the width of your hand is enough.
+
+50
+00:02:14,694 --> 00:02:16,398
+There's one more problem.
+
+51
+00:02:16,398 --> 00:02:19,511
+Everyone on the same channel shares the same air.
+
+52
+00:02:19,511 --> 00:02:21,391
+So Wi-Fi devices are polite.
+
+53
+00:02:21,391 --> 00:02:25,022
+Before they speak, they listen, and wait for a gap.
+
+54
+00:02:25,072 --> 00:02:27,302
+Your microwave oven is not polite.
+
+55
+00:02:27,302 --> 00:02:32,985
+It cooks at almost the same frequency as many routers, with about eight hundred watts.
+
+56
+00:02:32,985 --> 00:02:35,904
+The metal box keeps almost all of that inside.
+
+57
+00:02:35,904 --> 00:02:38,940
+But next to a whisper, even a tiny leak is loud.
+
+58
+00:02:38,940 --> 00:02:42,551
+So your video can freeze, while your popcorn cooks.
+
+59
+00:02:43,051 --> 00:02:45,729
+So here's how to get better Wi-Fi, for free.
+
+60
+00:02:45,729 --> 00:02:49,355
+Put the router out in the open, near the middle of your home.
+
+61
+00:02:49,355 --> 00:02:52,367
+Keep it away from metal, water, and the microwave.
+
+62
+00:02:52,367 --> 00:02:55,110
+And if one spot is bad, move a little.
+
+63
+00:02:55,210 --> 00:03:00,904
+And by the way, one of the people who helped choose the name says that Wi-Fi doesn't stand for anything.
+
+64
+00:03:00,904 --> 00:03:03,097
+A branding company made it up.
+
+65
+00:03:03,597 --> 00:03:05,052
+So, how does Wi-Fi work?
+
+66
+00:03:05,052 --> 00:03:07,026
+Your router shakes some electrons.
+
+67
+00:03:07,026 --> 00:03:09,765
+And across the room, your phone feels it.
+
+68
+00:03:09,965 --> 00:03:11,923
+Where's the worst dead spot in your home?
+
+69
+00:03:11,923 --> 00:03:13,541
+Tell me in the comments.
+
+70
+00:03:13,641 --> 00:03:19,609
+And if thin air can carry a movie, wait until you see how it carries a seventy-eight tonne plane.
