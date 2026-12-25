@@ -1,0 +1,283 @@
+1
+00:00:00,150 --> 00:00:01,526
+How does electricity work?
+
+2
+00:00:01,526 --> 00:00:03,897
+You flip a switch, and the light is on.
+
+3
+00:00:03,997 --> 00:00:05,665
+But here's the strange part.
+
+4
+00:00:05,665 --> 00:00:09,399
+The tiny things moving in that wire are slower than a snail.
+
+5
+00:00:09,499 --> 00:00:11,358
+So what got to the lamp so fast?
+
+6
+00:00:11,358 --> 00:00:14,338
+Let's follow the wire, all the way to the end.
+
+7
+00:00:14,838 --> 00:00:18,688
+Inside the lamp cord, the copper is already full of loose electrons.
+
+8
+00:00:18,688 --> 00:00:21,362
+They were there before you touched the switch.
+
+9
+00:00:21,362 --> 00:00:23,419
+Nobody has to deliver them.
+
+10
+00:00:23,419 --> 00:00:24,293
+Take this one.
+
+11
+00:00:24,293 --> 00:00:26,973
+It will probably never see a power station.
+
+12
+00:00:27,373 --> 00:00:31,119
+When you close the switch, they all get pushed, almost at once.
+
+13
+00:00:31,119 --> 00:00:32,797
+It's like a bicycle chain.
+
+14
+00:00:32,797 --> 00:00:35,983
+Press the pedal, and the back wheel turns right away.
+
+15
+00:00:35,983 --> 00:00:38,508
+No link had to travel there first.
+
+16
+00:00:38,608 --> 00:00:40,973
+And like a chain, it has to be a loop.
+
+17
+00:00:40,973 --> 00:00:44,582
+A switch just opens a gap in that loop, or closes it.
+
+18
+00:00:44,682 --> 00:00:45,927
+So the links crawl.
+
+19
+00:00:45,927 --> 00:00:50,116
+But the push races along the wire, not far off the speed of light.
+
+20
+00:00:50,616 --> 00:00:52,642
+Two words, and then we move on.
+
+21
+00:00:52,642 --> 00:00:54,726
+Voltage is how hard the push is.
+
+22
+00:00:54,726 --> 00:00:58,310
+Current is how much charge flows past every second.
+
+23
+00:00:58,510 --> 00:01:02,130
+And from a wall socket, electrons don't even crawl forward.
+
+24
+00:01:02,130 --> 00:01:05,865
+The push flips back and forth, fifty or sixty times a second.
+
+25
+00:01:05,865 --> 00:01:09,598
+So they tremble, by far less than the width of a hair.
+
+26
+00:01:09,698 --> 00:01:12,467
+That tiny tremble is enough to light your room.
+
+27
+00:01:13,067 --> 00:01:16,108
+Outside, there's a bird on the wire, and it's fine.
+
+28
+00:01:16,108 --> 00:01:18,984
+Both of its feet are at almost the same voltage.
+
+29
+00:01:18,984 --> 00:01:20,477
+No difference, no push.
+
+30
+00:01:20,477 --> 00:01:23,034
+So almost nothing flows through it.
+
+31
+00:01:23,034 --> 00:01:27,070
+If you touched that wire from the ground, you would become part of the loop.
+
+32
+00:01:27,070 --> 00:01:29,387
+So leave power lines to the birds.
+
+33
+00:01:29,587 --> 00:01:31,687
+And this grey can is a transformer.
+
+34
+00:01:31,687 --> 00:01:35,695
+It takes thousands of volts, and steps them down for your home.
+
+35
+00:01:36,195 --> 00:01:38,705
+But why use so many volts in the first place?
+
+36
+00:01:38,705 --> 00:01:42,331
+Because current warms up the wire, and that heat is wasted.
+
+37
+00:01:42,331 --> 00:01:47,193
+Push ten times harder, and you need only a tenth of the current for the same power.
+
+38
+00:01:47,193 --> 00:01:50,555
+The heat lost in the wire drops to one hundredth.
+
+39
+00:01:50,655 --> 00:01:54,402
+That's why the big lines carry hundreds of thousands of volts.
+
+40
+00:01:54,402 --> 00:01:59,913
+In the United States, only about five percent of the electricity gets lost on the way.
+
+41
+00:02:00,413 --> 00:02:02,132
+And here's the end of the wire.
+
+42
+00:02:02,132 --> 00:02:04,047
+Nobody is pouring anything into it.
+
+43
+00:02:04,047 --> 00:02:05,969
+Something is just spinning.
+
+44
+00:02:06,069 --> 00:02:11,600
+Move a magnet past a coil of wire, and the electrons inside get pushed.
+
+45
+00:02:11,600 --> 00:02:14,950
+Michael Faraday showed that in 1831.
+
+46
+00:02:15,050 --> 00:02:17,047
+As the magnet turns, the push flips.
+
+47
+00:02:17,047 --> 00:02:18,445
+One way, then the other.
+
+48
+00:02:18,445 --> 00:02:20,642
+That's the tremble in your lamp.
+
+49
+00:02:20,742 --> 00:02:22,594
+Falling water can spin it.
+
+50
+00:02:22,594 --> 00:02:23,581
+So can wind.
+
+51
+00:02:23,581 --> 00:02:27,902
+So can steam, from burning coal or gas, or from a nuclear reactor.
+
+52
+00:02:27,902 --> 00:02:30,310
+Solar panels are the big exception.
+
+53
+00:02:30,310 --> 00:02:32,870
+They push electrons with light.
+
+54
+00:02:33,370 --> 00:02:35,014
+Now, ride the push back home.
+
+55
+00:02:35,014 --> 00:02:35,960
+Over the hills.
+
+56
+00:02:35,960 --> 00:02:37,354
+Through the transformer.
+
+57
+00:02:37,354 --> 00:02:38,251
+Past the bird.
+
+58
+00:02:38,251 --> 00:02:39,796
+And into your wall.
+
+59
+00:02:39,896 --> 00:02:44,194
+In the lamp, the trembling electrons give their energy away, as light.
+
+60
+00:02:44,294 --> 00:02:45,267
+And our electron?
+
+61
+00:02:45,267 --> 00:02:46,193
+It's still here.
+
+62
+00:02:46,193 --> 00:02:47,704
+It has barely moved.
+
+63
+00:02:48,304 --> 00:02:50,146
+So, how does electricity work?
+
+64
+00:02:50,146 --> 00:02:51,770
+Far away, something spins.
+
+65
+00:02:51,770 --> 00:02:54,337
+And in your home, electrons tremble.
+
+66
+00:02:54,537 --> 00:02:56,078
+What spins for your home?
+
+67
+00:02:56,078 --> 00:02:57,459
+Water, wind, or steam?
+
+68
+00:02:57,459 --> 00:02:58,627
+Or is it sunlight?
+
+69
+00:02:58,627 --> 00:03:00,514
+Tell me in the comments.
+
+70
+00:03:00,614 --> 00:03:05,600
+And if you shake electrons much, much faster, they can send a movie through a wall.
+
+71
+00:03:05,600 --> 00:03:06,974
+That's Wi-Fi.
