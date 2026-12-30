@@ -1,0 +1,219 @@
+1
+00:00:00,150 --> 00:00:03,400
+This straight line is the long way to Los Angeles.
+
+2
+00:00:03,500 --> 00:00:05,461
+You're in Tokyo, by the window.
+
+3
+00:00:05,461 --> 00:00:08,824
+On the little screen, your route bends up toward Alaska.
+
+4
+00:00:08,824 --> 00:00:12,363
+So why don't planes fly straight across the Pacific?
+
+5
+00:00:12,563 --> 00:00:13,574
+Here's the secret.
+
+6
+00:00:13,574 --> 00:00:14,401
+This one does.
+
+7
+00:00:14,401 --> 00:00:16,087
+It's the map that bends.
+
+8
+00:00:16,687 --> 00:00:17,428
+Hour one.
+
+9
+00:00:17,428 --> 00:00:19,991
+While you wait for lunch, take an orange.
+
+10
+00:00:19,991 --> 00:00:22,896
+Put a dot for Tokyo, and a dot for Los Angeles.
+
+11
+00:00:22,896 --> 00:00:25,632
+Now pull a string tight between them.
+
+12
+00:00:25,732 --> 00:00:28,022
+A tight string finds the shortest way.
+
+13
+00:00:28,022 --> 00:00:29,658
+And look, it climbs north.
+
+14
+00:00:29,658 --> 00:00:31,458
+That's called a great circle.
+
+15
+00:00:31,458 --> 00:00:34,748
+It's the straightest path you can draw on a ball.
+
+16
+00:00:34,948 --> 00:00:37,230
+Now peel the Earth, and press it flat.
+
+17
+00:00:37,230 --> 00:00:39,621
+Near the top, everything has to stretch.
+
+18
+00:00:39,621 --> 00:00:42,467
+So the tight string comes out as a curve.
+
+19
+00:00:42,667 --> 00:00:48,314
+On this map, the line drawn with a ruler is about four hundred and eighty kilometres longer.
+
+20
+00:00:48,914 --> 00:00:49,683
+Hour three.
+
+21
+00:00:49,683 --> 00:00:51,887
+Your plane isn't exactly on the string.
+
+22
+00:00:51,887 --> 00:00:53,773
+It's looking for a river.
+
+23
+00:00:53,873 --> 00:00:57,645
+High above the clouds, the jet stream blows from west to east.
+
+24
+00:00:57,645 --> 00:01:01,189
+On average, about a hundred and eighty kilometres an hour.
+
+25
+00:01:01,189 --> 00:01:03,761
+Sometimes, more than four hundred.
+
+26
+00:01:03,861 --> 00:01:05,923
+Flying east, you want to ride it.
+
+27
+00:01:05,923 --> 00:01:08,933
+Flying back west, you want to stay out of its way.
+
+28
+00:01:08,933 --> 00:01:14,459
+So the best route changes with the wind, and new Pacific tracks are published every day.
+
+29
+00:01:15,059 --> 00:01:15,790
+Hour five.
+
+30
+00:01:15,790 --> 00:01:17,827
+Outside, there's nothing but water.
+
+31
+00:01:17,827 --> 00:01:19,846
+So what if an engine stops?
+
+32
+00:01:19,946 --> 00:01:22,496
+A jet with two engines can fly on one.
+
+33
+00:01:22,496 --> 00:01:25,896
+But the rules say an airport has to be within reach.
+
+34
+00:01:25,896 --> 00:01:28,446
+The basic limit is sixty minutes away.
+
+35
+00:01:28,446 --> 00:01:33,338
+With special approval, it can be three hours, and in some cases, more.
+
+36
+00:01:33,438 --> 00:01:38,927
+And the northern route passes near Alaska, where tiny towns have very long runways.
+
+37
+00:01:38,927 --> 00:01:43,469
+In 2013, a jet from Tokyo landed in Cold Bay with an engine warning.
+
+38
+00:01:43,469 --> 00:01:47,192
+There were a hundred and seventy-eight people on board.
+
+39
+00:01:47,192 --> 00:01:50,052
+That's more than lived in the town.
+
+40
+00:01:50,652 --> 00:01:51,540
+Hour seven.
+
+41
+00:01:51,540 --> 00:01:56,915
+Someone in row thirty says planes avoid the Pacific, because it's too dangerous.
+
+42
+00:01:56,915 --> 00:01:57,707
+They don't.
+
+43
+00:01:57,707 --> 00:02:01,643
+Sydney to Los Angeles is a daily flight, right over the middle.
+
+44
+00:02:01,743 --> 00:02:05,323
+And on the flat map, that one looks almost perfectly straight.
+
+45
+00:02:05,323 --> 00:02:08,089
+Close to the equator, the map hardly stretches.
+
+46
+00:02:08,089 --> 00:02:08,903
+Same ocean.
+
+47
+00:02:08,903 --> 00:02:10,096
+Same kind of path.
+
+48
+00:02:10,096 --> 00:02:12,123
+Different part of the map.
+
+49
+00:02:12,723 --> 00:02:13,632
+Wheels down.
+
+50
+00:02:13,632 --> 00:02:16,869
+So, why don't planes fly straight across the Pacific?
+
+51
+00:02:16,869 --> 00:02:18,005
+They do, almost.
+
+52
+00:02:18,005 --> 00:02:23,062
+The Earth is round, the map is flat, and the wind and the runways do the rest.
+
+53
+00:02:23,262 --> 00:02:26,286
+What's the strangest route you've ever seen on a seat screen?
+
+54
+00:02:26,286 --> 00:02:27,989
+Tell me in the comments.
+
+55
+00:02:28,089 --> 00:02:32,147
+And if you'd like to know what was holding you up all that time, that's next.
